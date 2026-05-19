@@ -397,7 +397,7 @@ To re-package the unpacked build as a `.crx` for distribution, use Chrome itself
 
 ## License
 
-This repository does not currently declare a license. All rights reserved by the author until a license file is added. If you want to fork or redistribute, open an issue.
+This repository does not currently declare a license. Use it as you please.
 
 ---
 
